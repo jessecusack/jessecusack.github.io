@@ -10,6 +10,7 @@ nav:
 - [RIOT](#riot): Interior submesoscale processes
 - [Akaska](#akaska): Ice-ocean interactions at marine terminating glaciers
 - [ARCTERX](#arcterx): Submesoscale processes in mesoscale eddies
+- [SUNRISE](#sunrise): Dynamics of the Mississippi river plume
 
 ## RIOT
 
@@ -26,3 +27,7 @@ NSF funded.
 ## ARCTERX
 
 ONR funded.
+
+## SUNRISE
+
+NSF funded.

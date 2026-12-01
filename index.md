@@ -13,7 +13,7 @@ I am an [Assistant Professor in Physical Oceanography at Oregon State University
 
 {% capture text %}
 
-Ice-ocean interaction, submesoscale dynamics and tools for turbulence analysis.
+Ice-ocean interaction and submesoscale dynamics.
 
 {%
   include button.html
@@ -52,7 +52,7 @@ The people of the Ocean Cascades Group.
 
 {% capture text %}
 
-Journal articles on ocean physics.
+Journal articles.
 
 {%
   include button.html
