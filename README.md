@@ -1,6 +1,6 @@
 # Jesse Cusack and the Ocean Cascades Group
 
-Visit **[jessecusack.github.io/website-new](https://jessecusack.github.io/website-new)** 🚀
+Visit **[jessecusack.github.io](https://jessecusack.github.io)** 🚀
 
 _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs) 1.4.1_
 
