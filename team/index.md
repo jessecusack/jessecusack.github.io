@@ -10,6 +10,7 @@ nav:
 {% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
 {% include list.html data="members" component="portrait" filter="role == 'postdoc' and group != 'alumni'" %}
 {% include list.html data="members" component="portrait" filter="role == 'phd' and group != 'alumni'" %}
+{% include list.html data="members" component="portrait" filter="role == 'grad-employee' and group != 'alumni'" %}
 {% include list.html data="members" component="portrait" filter="role == 'technician' and group != 'alumni'" %}
 
 ## Alumni

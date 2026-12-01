@@ -18,6 +18,10 @@ ms:
   icon: fa-solid fa-graduation-cap
   description: MS Student
 
+grad-employee:
+  icon: fa-solid fa-graduation-cap
+  description: Graduate Student Employee
+
 technician:
   icon: fa-solid fa-screwdriver-wrench
   description: Technician
