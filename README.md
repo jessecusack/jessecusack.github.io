@@ -1,32 +1,33 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17228741.svg)](https://doi.org/10.5281/zenodo.17228741)
+# Jesse Cusack and the Ocean Cascades Group
 
-<h1 align="center">Lab Website Template</h1>
-<p align="center">
-<img height="200" src="https://raw.githubusercontent.com/greenelab/lab-website-template/main/images/share.jpg?raw=true" alt="Lab Website Template">
-</p>
+Visit **[jessecusack.github.io](https://jessecusack.github.io)** 🚀
 
-Lab Website Template (LWT) is an easy-to-use, flexible website template for labs.
-Spend less time worrying about managing a website and citations, and more time running your lab.
+_Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs) 1.4.1_
 
-👇👇 **Get Started** 👇👇
+## Preview
 
-[**Documentation**](https://greene-lab.gitbook.io/lab-website-template-docs)
+```sh
+brew install ruby@3.4
+export PATH="$(brew --prefix ruby@3.4)/bin:$PATH"
+bundle config set --local path vendor/bundle   # first time only
+bundle install                                 # first time only
+bundle exec jekyll serve --livereload          # http://localhost:4000
+```
 
-## Key Features
+Restart the preview after editing `_config.yaml`.
 
-- 🤖 Based on Git, GitHub, and Jekyll.
-- 📜 Automatically generated citations from simple identifiers (DOI, PubMed, ORCID, and many more) using Manubot. E.g. `doi:1234/5678` -> `title`, `authors`, `publisher`, `date`, etc.
-- 🧱 A comprehensive and flexible suite of pre-made components (building blocks) for structuring and styling your website:
-  - Formatted tables, code blocks, figures, and other basic elements.
-  - Citations with thumbnails and other rich details.
-  - List large sets of data with flexible filters and components.
-  - ...many more
-- 👁️ Automatic pull request previews.
-- ⚙️ Easy and automated configuration.
-- 👥 Team member pages with bios, roles, and social media links.
-- 🖋️ Blog posts with tags and rich content.
-- 📱 Works and looks good on desktop and mobile.
-- 🤝 Great documentation and support (if we do say so ourselves).
-- ... and much more!
+## Where things live
 
-![GitHub last commit](https://img.shields.io/github/last-commit/greenelab/lab-website-template)
+| What | File |
+| --- | --- |
+| Site title and footer links | `_config.yaml` |
+| Homepage | `index.md` |
+| Group members, including interests and education | `_members/` (one file each), photos in `images/team/` |
+| Research projects, gallery, contact | `research/index.md`, `gallery/index.md`, `contact/index.md` |
+| Publications | from ORCID (`_data/orcid.yaml`), plus extras in `_data/sources.yaml` |
+
+Don't edit `_data/citations.yaml`; it is generated. GitHub updates it on each push and weekly. To update it locally:
+
+```sh
+uv run --python 3.11 --with-requirements _cite/requirements.txt python _cite/cite.py
+```

@@ -2,26 +2,19 @@
 title: Research
 nav:
   order: 1
-  tooltip: Published works
+  tooltip: Projects and software
+redirect_from:
+  - /projects/
+  - /project/
+  - /project/arcterx/
+  - /project/leconte/
+  - /project/mixsea/
+  - /project/vietnam/
 ---
 
-# {% include icon.html icon="fa-solid fa-microscope" %}Research
+# {% include icon.html icon="fa-solid fa-wrench" %}Research
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-
-{% include section.html %}
-
-## Highlighted
-
-{% include citation.html lookup="Open collaborative writing with Manubot" style="rich" %}
-
-{% include section.html %}
-
-## All
-
-{% include search-box.html %}
-
-{% include search-info.html %}
-
-{% include list.html data="citations" component="citation" style="rich" %}
+- Bottom boundary layer submesoscale dynamics off the coast of Vietnam
+- Ocean-driven ice melt at marine terminating glaciers
+- Submesoscale processes in mesoscale eddies
+- mixsea: a python module for turbulence analysis of ocean observations

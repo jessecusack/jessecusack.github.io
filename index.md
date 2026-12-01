@@ -1,35 +1,24 @@
 ---
 ---
 
-# Lab Website Template
+{% capture profile %}
+{% include portrait.html lookup="jesse-cusack" %}
+{% endcapture %}
 
-[Lab Website Template](https://github.com/greenelab/lab-website-template) is an easy-to-use, flexible website template for [labs](https://www.greenelab.com/).
-Spend less time worrying about managing a website and citations, and more time running your lab.
+{% include float.html content=profile %}
 
-{%
-  include button.html
-  type="docs"
-  link="https://greene-lab.gitbook.io/lab-website-template-docs"
-%}
-{%
-  include button.html
-  type="github"
-  text="On GitHub"
-  link="greenelab/lab-website-template"
-%}
+I am an [Assistant Professor in Physical Oceanography at Oregon State University](https://ceoas.oregonstate.edu/people/jesse-cusack), where I lead the Ocean Cascades Group. I am interested in ocean physics over length scales from turbulence (millimeters) to mesoscale eddies (hundreds of kilometers) and their impact on Earth's climate. My approach combines high resolution in situ observations with numerical simulations. I practice open science by making my analysis and software [available online](https://github.com/jessecusack).
 
 {% include section.html %}
 
-## Highlights
-
 {% capture text %}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Ice-ocean interaction, submesoscale dynamics and tools for turbulence analysis.
 
 {%
   include button.html
   link="research"
-  text="See our publications"
+  text="Browse projects"
   icon="fa-solid fa-arrow-right"
   flip=true
   style="bare"
@@ -39,20 +28,36 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 {%
   include feature.html
-  image="images/photo.jpg"
+  image="images/gallery/iceberg.jpg"
   link="research"
-  title="Our Research"
+  title="Research"
   text=text
 %}
 
-{% capture text %}
+**Team**
+{:.center}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+The people of the Ocean Cascades Group.
+{:.center}
 
 {%
   include button.html
-  link="projects"
-  text="Browse our projects"
+  link="team"
+  text="Meet the team"
+  icon="fa-solid fa-arrow-right"
+  flip=true
+  style="bare"
+%}
+{:.center}
+
+{% capture text %}
+
+Journal articles on ocean physics.
+
+{%
+  include button.html
+  link="publications"
+  text="See publications"
   icon="fa-solid fa-arrow-right"
   flip=true
   style="bare"
@@ -62,33 +67,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 {%
   include feature.html
-  image="images/photo.jpg"
-  link="projects"
-  title="Our Projects"
+  image="images/gallery/rainbow_vmp.jpg"
+  link="publications"
+  title="Publications"
   flip=true
-  style="bare"
-  text=text
-%}
-
-{% capture text %}
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-
-{%
-  include button.html
-  link="team"
-  text="Meet our team"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
-
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="team"
-  title="Our Team"
   text=text
 %}
