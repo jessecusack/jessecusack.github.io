@@ -1,0 +1,19 @@
+.citation-container .citation {
+  margin: 0;
+  border-radius: 0;
+  border-bottom: 1px solid var(--light-gray);
+  box-shadow: none;
+}
+
+.citation-container .citation-text {
+  gap: 2px;
+  padding: 12px 0;
+  font-size: 0.85rem;
+  line-height: var(--compact);
+}
+
+.citation-container .citation-text > .icon {
+  display: none;
+}
+
+/*# sourceMappingURL=publications.css.map */
