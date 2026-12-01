@@ -1,1 +1,1 @@
-Sitemap: https://jessecusack.github.io/website-new/sitemap.xml
+Sitemap: https://jessecusack.github.io/sitemap.xml
